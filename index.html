@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mini donitas personalizadas">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>🍩 Mini Donitas</title>
+</head>
+<body>
+<input type="checkbox" id="menu-toggle">
+
+<nav>
+    <label for="menu-toggle" class="hamburguesa">
+        ☰
+    </label>
+    <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="#">Sabores</a></li>
+        <li><a href="#">Glaseados</a></li>
+        <li><a href="#">Contacto</a></li>
+        <li><a href="index2.html">Otros productos</a></li>
+    </ul>
+</nav>
+<header>
+    <h1>🍩MINI DONITAS🍩</h1>
+    <p>Crea tus donitas favoritas con sabores y glaseados a elección.</p>
+</header>
+<main>
+    <figure class="card-custom">
+        <img src="Sabores.png" alt="Mini donitas de varios sabores" width="500">
+        <figcaption>🍩 Nuestros sabores</figcaption>
+    </figure>
+
+    <section class="card-custom">
+        <h2>Elige el sabor</h2>
+        <ul>
+            <li>Chocolate</li>
+            <li>Vainilla</li>
+            <li>Frutilla</li>
+            <li>Limón</li>
+        </ul>
+    </section>
+
+    <figure class="card-custom">
+        <img src="glaseados.png" alt="Mini donitas con glaseados" width="500">
+        <figcaption>🍩 Nuestros glaseados</figcaption>
+    </figure>
+
+    <section class="card-custom">
+        <h2>Elige el glaseado</h2>
+        <ul>
+            <li>Chocolate amargo</li>
+            <li>Chocolate negro</li>
+            <li>Chocolate blanco</li>
+            <li>Dulce de leche</li>
+        </ul>
+    </section>
+
+    <section class="card-custom">
+        <h2>🍩 Haz tu pedido</h2>
+        <p>Completa el formulario para pedir tus mini donitas</p>
+
+        <form>
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" required placeholder="Escribe tu nombre">
+
+            <label for="email">Correo electrónico</label>
+            <input type="email" id="email" name="email" required placeholder="Escribe tu correo">
+
+            <label for="mensaje">¿Cómo quieres tus donitas?</label>
+            <textarea id="mensaje" name="mensaje" rows="5"
+                placeholder="Ej: 6 de chocolate con glaseado blanco"></textarea>
+
+            <button type="submit" class="boton-personalizado">
+                Enviar pedido
+            </button>
+        </form>
+    </section>
+</main>
+<footer class="card-custom">
+    <h3>Contacto</h3>
+    <p>Síguenos en nuestras redes sociales</p>
+    <a href="#">Instagram</a>
+</footer>
+</body>
+</html>

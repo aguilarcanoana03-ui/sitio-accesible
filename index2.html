@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Otros productos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<input type="checkbox" id="menu-toggle">
+<nav>
+    <label for="menu-toggle" class="hamburguesa">
+        ☰
+    </label>
+
+    <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="#">Sabores</a></li>
+        <li><a href="#">Glaseados</a></li>
+        <li><a href="#">Contacto</a></li>
+        <li><a href="index2.html">Otros productos</a></li>
+    </ul>
+
+</nav>
+<header>
+    <h1>Otros productos</h1>
+    <p>Descubre más productos de nuestra tienda</p>
+</header>
+<main>
+    <figure class="card-custom">
+        <img src="cupcakes.png" alt="Cupcakes de vainilla, chocolate y red velvet">
+        <figcaption>🧁Nuestros cupcakes</figcaption>
+    </figure>
+
+    <section class="card-custom">
+        <h2>🧁 Cupcakes</h2>
+        <ul>
+            <li>Cupcake de vainilla</li>
+            <li>Cupcake de chocolate</li>
+            <li>Cupcake de red velvet</li>
+        </ul>
+    </section>
+
+    <figure class="card-custom">
+        <img src="galletas.png" alt="Galletas de diferentes sabores">
+        <figcaption>🍪 Nuestras galletas</figcaption>
+    </figure>
+
+    <section class="card-custom">
+        <h2>🍪 Galletas</h2>
+        <ul>
+            <li>Galletas de chocolate con chispas de chocolate negro</li>
+            <li>Galletas de vainilla con chispas de chocolate negro</li>
+            <li>Galletas red velvet con chispas de chocolate blanco</li>
+        </ul>
+    </section>
+
+    <section class="card-custom">
+        <h2>Haz tu pedido</h2>
+        <p>Completa el formulario para pedir tu producto favorito</p>
+
+        <form>
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" required placeholder="Escribe tu nombre">
+
+            <label for="email">Correo electrónico</label>
+            <input type="email" id="email" name="email" required placeholder="Escribe tu correo">
+
+            <label for="mensaje">¿Qué deseas saborear hoy?</label>
+            <textarea id="mensaje" name="mensaje" rows="5"
+                placeholder="Ej: 3 galletas red velvet, 2 cupcakes de chocolate"></textarea>
+
+            <button type="submit" class="boton-personalizado">
+                Enviar pedido
+            </button>
+        </form>
+    </section>
+
+</main>
+
+<footer class="card-custom">
+    <p>💖 Hecho con amor para los amantes de los dulces</p>
+</footer>
+</body>
+</html>
